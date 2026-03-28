@@ -3,16 +3,12 @@
 ## 📌 Objective
 To analyze user behavior on an e-commerce platform and predict purchase intent using machine learning techniques.
 
----
-
 ## 📊 Dataset
 - Source: Kaggle E-commerce Events Dataset
 - Contains user interactions such as:
   - view
   - cart
   - purchase
-
----
 
 ## ⚙️ Project Workflow
 
@@ -21,8 +17,6 @@ To analyze user behavior on an e-commerce platform and predict purchase intent u
 3. Feature Engineering (Session-based)
 4. Model Building
 5. Evaluation
-
----
 
 ## 🧠 Feature Engineering
 
@@ -33,30 +27,22 @@ Converted raw event-level data into session-level features:
 - unique_products → number of distinct products  
 - is_purchase → target variable  
 
----
-
 ## 🤖 Models Used
 
 - Logistic Regression
 - Decision Tree (optional)
 - Random Forest (optional)
 
----
-
 ## 📈 Output
 
 - Predicts whether a user session will result in a purchase
 - Handles real-world imbalanced dataset
-
----
 
 ## 🚀 Key Difference from Existing Systems
 
 - Uses **session-level feature engineering**
 - Focuses on **behavior patterns instead of raw clicks**
 - Converts raw logs into structured ML-ready dataset
-
----
 
 ## 🛠️ Tools Used
 
@@ -65,9 +51,5 @@ Converted raw event-level data into session-level features:
 - Scikit-learn
 - Jupyter Notebook
 
----
-
 ##Note
-
 Dataset is not uploaded due to large size.  
-Use Kaggle dataset to run this project locally.
